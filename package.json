@@ -1,0 +1,15 @@
+{
+  "name": "fullstack_project",
+  "version": "1.0.0",
+  "description": "my first fullstack project.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "javascript.",
+    "backend"
+  ],
+  "author": "Aditya Yenkeshwar",
+  "license": "ISC"
+}
